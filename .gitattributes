@@ -1,0 +1,2 @@
+*.exe linguist-language=Python
+*.dll linguist-language=Python
