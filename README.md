@@ -1,3 +1,4 @@
+![Python](https://img.shields.io/badge/Made%20with-Python-3.x-blue?logo=python&logoColor=white)
 # FastADB_Tool
 Программа для удобной прошивки телефонов через ADB и Fastboot. Собрана в exe,
 
